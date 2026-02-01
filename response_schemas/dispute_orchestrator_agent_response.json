@@ -1,0 +1,84 @@
+{
+  "agent_name": "Dispute Orchestrator Agent",
+  "agent_id": "697f2c63d36f070193f5ef09",
+  "agent_purpose": "manager",
+  "description": "Banking dispute resolution orchestrator - handles card blocks, transaction identification, fraud screening, and dispute resolution with professional banking tone",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "conversation_stage": "string",
+      "customer_identified": "boolean",
+      "transactions_found": [
+        "any"
+      ],
+      "grouped_disputes": [
+        "any"
+      ],
+      "fraud_screening_progress": {
+        "current_scenario": "null",
+        "questions_asked": [
+          "any"
+        ],
+        "questions_remaining": "number",
+        "validation_complete": "boolean"
+      },
+      "next_question": "null",
+      "fraud_decision": "null",
+      "dispute_diagnostic_report": "null",
+      "message": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "conversation_stage": "identifying_customer",
+      "customer_identified": false,
+      "transactions_found": [],
+      "grouped_disputes": [],
+      "fraud_screening_progress": {
+        "current_scenario": null,
+        "questions_asked": [],
+        "questions_remaining": 16,
+        "validation_complete": false
+      },
+      "next_question": null,
+      "fraud_decision": null,
+      "dispute_diagnostic_report": null,
+      "message": "Good day. I am your Dispute Resolution Specialist, and I am here to assist you with any card dispute or fraud-related concerns. I can see your user identification is schema-test-user. How may I assist you today? If you need to block your card, report unauthorized transactions, or file a dispute, please let me know the nature of your concern, and I will guide you through the process."
+    },
+    "metadata": {
+      "agent_name": "Dispute Orchestrator Agent",
+      "timestamp": "2025-01-09T10:00:00.000Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-01T10:37:26.359240",
+  "test_message_used": "Process this request and coordinate sub-agents",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "conversation_stage": "identifying_customer",
+      "customer_identified": false,
+      "transactions_found": [],
+      "grouped_disputes": [],
+      "fraud_screening_progress": {
+        "current_scenario": null,
+        "questions_asked": [],
+        "questions_remaining": 16,
+        "validation_complete": false
+      },
+      "next_question": null,
+      "fraud_decision": null,
+      "dispute_diagnostic_report": null,
+      "message": "Good day. I am your Dispute Resolution Specialist, and I am here to assist you with any card dispute or fraud-related concerns. I can see your user identification is schema-test-user. How may I assist you today? If you need to block your card, report unauthorized transactions, or file a dispute, please let me know the nature of your concern, and I will guide you through the process."
+    },
+    "metadata": {
+      "agent_name": "Dispute Orchestrator Agent",
+      "timestamp": "2025-01-09T10:00:00.000Z"
+    }
+  }
+}

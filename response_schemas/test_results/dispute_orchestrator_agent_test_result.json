@@ -1,0 +1,15 @@
+{
+  "agent_name": "Dispute Orchestrator Agent",
+  "agent_id": "697f2c63d36f070193f5ef09",
+  "test_message": "Yes, I want to dispute the $89.99 charge from TechGadgets on December 15th",
+  "expected_purpose": "manager",
+  "timestamp": "2026-02-01T10:36:43.211715",
+  "is_valid_json": false,
+  "validation_errors": [
+    "Response is not valid JSON: Expecting value: line 1 column 1 (char 0)"
+  ],
+  "actual_response": {
+    "raw_text": "```json\n{\n  \"status\": \"success\",\n  \"result\": {\n    \"conversation_stage\": \"card_block_requested\",\n    \"customer_identified\": false,\n    \"transactions_found\": [],\n    \"grouped_disputes\": [],\n    \"fraud_screening_progress\": {\n      \"current_scenario\": null,\n      \"questions_asked\": [],\n      \"questions_remaining\": 16,\n      \"validation_complete\": false\n    },\n    \"next_question\": null,\n    \"fraud_decision\": null,\n    \"dispute_diagnostic_report\": null,\n    \"message\": \"Thank you for contacting us regarding the $89.99 charge from TechGadgets on December 15th. I understand this is concerning, and I am here to assist you with this dispute.\\n\\nFor your security, would you like me to block your card while we investigate this transaction? Additionally, to proceed with the dispute investigation and verify your account details, may I please have your account number or customer ID?\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Dispute Orchestrator Agent\",\n    \"timestamp\": \"2025-01-09T12:00:00Z\"\n  }\n}\n```"
+  },
+  "raw_response": "```json\n{\n  \"status\": \"success\",\n  \"result\": {\n    \"conversation_stage\": \"card_block_requested\",\n    \"customer_identified\": false,\n    \"transactions_found\": [],\n    \"grouped_disputes\": [],\n    \"fraud_screening_progress\": {\n      \"current_scenario\": null,\n      \"questions_asked\": [],\n      \"questions_remaining\": 16,\n      \"validation_complete\": false\n    },\n    \"next_question\": null,\n    \"fraud_decision\": null,\n    \"dispute_diagnostic_report\": null,\n    \"message\": \"Thank you for contacting us regarding the $89.99 charge from TechGadgets on December 15th. I understand this is concerning, and I am here to assist you with this dispute.\\n\\nFor your security, would you like me to block your card while we investigate this transaction? Additionally, to proceed with the dispute investigation and verify your account details, may I please have your account number or customer ID?\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Dispute Orchestrator Agent\",\n    \"timestamp\": \"2025-01-09T12:00:00Z\"\n  }\n}\n```"
+}
